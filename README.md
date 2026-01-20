@@ -49,5 +49,5 @@ This project leverages Large Language Models (LLMs), semantic search, and a clea
 
 ---
 
-## 📂 Project Structure
+
 
